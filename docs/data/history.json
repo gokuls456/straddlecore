@@ -256,5 +256,16 @@
    }
   },
   "total": -286.0
+ },
+ {
+  "date": "2026-12-01",
+  "strategies": {
+   "hedged_selling": {
+    "pnl": -247.0,
+    "status": "CLOSED",
+    "note": "Stop-loss hit on 25950 PE"
+   }
+  },
+  "total": -247.0
  }
 ]
