@@ -6,7 +6,7 @@
   ]
  },
  "date": "2026-11-30",
- "last_tick": "15:39:49",
+ "last_tick": "",
  "price_source": "Dhan (not connected yet)",
  "quotes_error": "",
  "last_error": "",
@@ -71,7 +71,7 @@
  ],
  "totals": {
   "week": -286.0,
-  "month": -1863.55,
+  "month": 0,
   "all": -1863.55,
   "days": 18,
   "per_strategy": {
@@ -84,5 +84,5 @@
    "trend_hedged_straddle": 0.0
   }
  },
- "updated_at": "2026-11-30 15:40:19 IST"
+ "updated_at": "2026-12-01 09:00:18 IST"
 }
