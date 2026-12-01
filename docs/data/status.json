@@ -6,7 +6,7 @@
   ]
  },
  "date": "2026-12-01",
- "last_tick": "14:17:53",
+ "last_tick": "14:28:19",
  "price_source": "Dhan (not connected yet)",
  "quotes_error": "",
  "last_error": "",
@@ -84,5 +84,5 @@
    "trend_hedged_straddle": 0.0
   }
  },
- "updated_at": "2026-12-01 14:17:53 IST"
+ "updated_at": "2026-12-01 14:28:19 IST"
 }
