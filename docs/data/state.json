@@ -5,73 +5,15 @@
   "stale_warned": false,
   "strategies": {
     "hedged_selling": {
-      "status": "OPEN",
-      "note": "Re-entry 15 min after stop-loss",
-      "trade": {
-        "kind": "seller",
-        "legs": [
-          {
-            "symbol": "NIFTY 01 DEC 26250 CE",
-            "strike": 26250,
-            "opt": "CE",
-            "side": "BUY",
-            "qty": 65,
-            "entry": 6.6,
-            "cur": 6.6,
-            "high": 6.6,
-            "sl": null,
-            "live": true
-          },
-          {
-            "symbol": "NIFTY 01 DEC 25650 PE",
-            "strike": 25650,
-            "opt": "PE",
-            "side": "BUY",
-            "qty": 65,
-            "entry": 2.9,
-            "cur": 2.9,
-            "high": 2.9,
-            "sl": null,
-            "live": true
-          },
-          {
-            "symbol": "NIFTY 01 DEC 25950 CE",
-            "strike": 25950,
-            "opt": "CE",
-            "side": "SELL",
-            "qty": 65,
-            "entry": 80.15,
-            "cur": 80.15,
-            "high": 80.15,
-            "sl": 112.21,
-            "live": true
-          },
-          {
-            "symbol": "NIFTY 01 DEC 25950 PE",
-            "strike": 25950,
-            "opt": "PE",
-            "side": "SELL",
-            "qty": 65,
-            "entry": 60.0,
-            "cur": 60.0,
-            "high": 60.0,
-            "sl": 84.0,
-            "live": true
-          }
-        ],
-        "target": 4000,
-        "stop": -4000,
-        "exit": "15:25",
-        "reentry": true,
-        "why": "Re-entry 15 min after stop-loss",
-        "entry_time": "10:21",
-        "spot": 25969.05
-      },
-      "pnl": -234.0,
+      "status": "CLOSED",
+      "note": "Stop-loss hit on 25950 PE",
+      "trade": null,
+      "pnl": -247.0,
       "events": [
         "10:00 Entry @ NIFTY 25,987",
         "10:06 Exit \u2212\u20b9234",
-        "10:21 Re-entry @ NIFTY 25,969"
+        "10:21 Re-entry @ NIFTY 25,969",
+        "10:30 Exit \u2212\u20b913"
       ],
       "reentry_at": "2026-12-01T10:21:05.551361"
     }
