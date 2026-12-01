@@ -1,21 +1,15 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "announced": true,
-  "summary_sent": true,
+  "summary_sent": false,
   "stale_warned": false,
   "strategies": {
     "hedged_selling": {
-      "status": "CLOSED",
-      "note": "Stop-loss hit on 25800 CE",
+      "status": "WAITING",
+      "note": "",
       "trade": null,
-      "pnl": -286.0,
-      "events": [
-        "10:00 Entry @ NIFTY 25,808",
-        "10:06 Exit \u2212\u20b9306",
-        "10:21 Re-entry @ NIFTY 25,810",
-        "12:11 Exit +\u20b920"
-      ],
-      "reentry_at": "2026-11-30T10:21:06.555206"
+      "pnl": 0.0,
+      "events": []
     }
   }
 }
