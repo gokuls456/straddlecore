@@ -6,7 +6,7 @@
   ]
  },
  "date": "2026-12-02",
- "last_tick": "10:41:25",
+ "last_tick": "10:47:39",
  "price_source": "Dhan live",
  "quotes_error": "",
  "last_error": "",
@@ -15,69 +15,10 @@
   {
    "id": "hedged_selling",
    "name": "Iron Butterfly",
-   "status": "OPEN",
-   "note": "Daily 10 AM entry",
-   "pnl": -48.75,
-   "open_trade": {
-    "kind": "seller",
-    "legs": [
-     {
-      "symbol": "NIFTY 08 DEC 25950 CE",
-      "strike": 25950,
-      "opt": "CE",
-      "side": "BUY",
-      "qty": 65,
-      "entry": 95.2,
-      "cur": 90.95,
-      "high": 97.4,
-      "sl": null,
-      "live": true
-     },
-     {
-      "symbol": "NIFTY 08 DEC 25350 PE",
-      "strike": 25350,
-      "opt": "PE",
-      "side": "BUY",
-      "qty": 65,
-      "entry": 94.15,
-      "cur": 101.45,
-      "high": 106.25,
-      "sl": null,
-      "live": true
-     },
-     {
-      "symbol": "NIFTY 08 DEC 25650 CE",
-      "strike": 25650,
-      "opt": "CE",
-      "side": "SELL",
-      "qty": 65,
-      "entry": 209.15,
-      "cur": 200.75,
-      "high": 212.65,
-      "sl": 250.98,
-      "live": true
-     },
-     {
-      "symbol": "NIFTY 08 DEC 25650 PE",
-      "strike": 25650,
-      "opt": "PE",
-      "side": "SELL",
-      "qty": 65,
-      "entry": 212.45,
-      "cur": 224.65,
-      "high": 231.95,
-      "sl": 254.94,
-      "live": true
-     }
-    ],
-    "target": 4000,
-    "stop": -4000,
-    "exit": "15:25",
-    "reentry": false,
-    "why": "Daily 10 AM entry",
-    "entry_time": "10:00",
-    "spot": 25633.55
-   }
+   "status": "REENTRY_WAIT",
+   "note": "Stop-loss hit on 25650 PE",
+   "pnl": -143.0,
+   "open_trade": null
   },
   {
    "id": "nifty_10_12_put",
@@ -143,5 +84,5 @@
    "trend_hedged_straddle": 0.0
   }
  },
- "updated_at": "2026-12-02 10:41:25 IST"
+ "updated_at": "2026-12-02 10:47:39 IST"
 }
