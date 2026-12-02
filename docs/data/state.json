@@ -5,11 +5,72 @@
   "stale_warned": false,
   "strategies": {
     "hedged_selling": {
-      "status": "WAITING",
-      "note": "",
-      "trade": null,
+      "status": "OPEN",
+      "note": "Daily 10 AM entry",
+      "trade": {
+        "kind": "seller",
+        "legs": [
+          {
+            "symbol": "NIFTY 08 DEC 25950 CE",
+            "strike": 25950,
+            "opt": "CE",
+            "side": "BUY",
+            "qty": 65,
+            "entry": 95.2,
+            "cur": 95.2,
+            "high": 95.2,
+            "sl": null,
+            "live": true
+          },
+          {
+            "symbol": "NIFTY 08 DEC 25350 PE",
+            "strike": 25350,
+            "opt": "PE",
+            "side": "BUY",
+            "qty": 65,
+            "entry": 94.15,
+            "cur": 94.15,
+            "high": 94.15,
+            "sl": null,
+            "live": true
+          },
+          {
+            "symbol": "NIFTY 08 DEC 25650 CE",
+            "strike": 25650,
+            "opt": "CE",
+            "side": "SELL",
+            "qty": 65,
+            "entry": 209.15,
+            "cur": 209.15,
+            "high": 209.15,
+            "sl": 250.98,
+            "live": true
+          },
+          {
+            "symbol": "NIFTY 08 DEC 25650 PE",
+            "strike": 25650,
+            "opt": "PE",
+            "side": "SELL",
+            "qty": 65,
+            "entry": 212.45,
+            "cur": 212.45,
+            "high": 212.45,
+            "sl": 254.94,
+            "live": true
+          }
+        ],
+        "target": 4000,
+        "stop": -4000,
+        "exit": "15:25",
+        "reentry": false,
+        "why": "Daily 10 AM entry",
+        "entry_time": "10:00",
+        "spot": 25633.55
+      },
       "pnl": 0.0,
-      "events": []
+      "events": [
+        "10:00 Entry @ NIFTY 25,634"
+      ]
     }
   }
 }
