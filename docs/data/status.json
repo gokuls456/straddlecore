@@ -6,7 +6,7 @@
   ]
  },
  "date": "2026-12-03",
- "last_tick": "10:54:34",
+ "last_tick": "11:04:51",
  "price_source": "Dhan live",
  "quotes_error": "",
  "last_error": "",
@@ -17,7 +17,7 @@
    "name": "Iron Butterfly",
    "status": "OPEN",
    "note": "Re-entry 15 min after stop-loss",
-   "pnl": 81.25,
+   "pnl": 133.25,
    "open_trade": {
     "kind": "seller",
     "legs": [
@@ -28,8 +28,8 @@
       "side": "BUY",
       "qty": 65,
       "entry": 87.45,
-      "cur": 77.4,
-      "high": 94.2,
+      "cur": 90.9,
+      "high": 94.75,
       "sl": null,
       "live": true
      },
@@ -40,7 +40,7 @@
       "side": "BUY",
       "qty": 65,
       "entry": 57.05,
-      "cur": 64.2,
+      "cur": 48.75,
       "high": 66.9,
       "sl": null,
       "live": true
@@ -52,8 +52,8 @@
       "side": "SELL",
       "qty": 65,
       "entry": 214.85,
-      "cur": 194.85,
-      "high": 227.25,
+      "cur": 226.15,
+      "high": 232.35,
       "sl": 300.79,
       "live": true
      },
@@ -64,7 +64,7 @@
       "side": "SELL",
       "qty": 65,
       "entry": 152.45,
-      "cur": 168.1,
+      "cur": 134.05,
       "high": 173.8,
       "sl": 213.43,
       "live": true
@@ -143,5 +143,5 @@
    "trend_hedged_straddle": 0.0
   }
  },
- "updated_at": "2026-12-03 10:54:34 IST"
+ "updated_at": "2026-12-03 11:04:51 IST"
 }
