@@ -17,7 +17,7 @@
             "side": "BUY",
             "qty": 65,
             "entry": 87.45,
-            "cur": 78.35,
+            "cur": 77.4,
             "high": 94.2,
             "sl": null,
             "live": true
@@ -29,8 +29,8 @@
             "side": "BUY",
             "qty": 65,
             "entry": 57.05,
-            "cur": 62.6,
-            "high": 66.1,
+            "cur": 64.2,
+            "high": 66.9,
             "sl": null,
             "live": true
           },
@@ -41,7 +41,7 @@
             "side": "SELL",
             "qty": 65,
             "entry": 214.85,
-            "cur": 196.75,
+            "cur": 194.85,
             "high": 227.25,
             "sl": 300.79,
             "live": true
@@ -53,8 +53,8 @@
             "side": "SELL",
             "qty": 65,
             "entry": 152.45,
-            "cur": 165.4,
-            "high": 172.15,
+            "cur": 168.1,
+            "high": 173.8,
             "sl": 213.43,
             "live": true
           }
