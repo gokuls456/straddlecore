@@ -5,8 +5,8 @@
   "stale_warned": false,
   "strategies": {
     "hedged_selling": {
-      "status": "OPEN",
-      "note": "Daily 10 AM entry",
+      "status": "REENTRY_WAIT",
+      "note": "Stop-loss hit on 25650 PE",
       "trade": {
         "kind": "seller",
         "legs": [
@@ -17,7 +17,7 @@
             "side": "BUY",
             "qty": 65,
             "entry": 80.9,
-            "cur": 80.9,
+            "cur": 68.35,
             "high": 80.9,
             "sl": null,
             "live": true
@@ -29,8 +29,8 @@
             "side": "BUY",
             "qty": 65,
             "entry": 61.7,
-            "cur": 61.7,
-            "high": 61.7,
+            "cur": 78.15,
+            "high": 78.15,
             "sl": null,
             "live": true
           },
@@ -41,7 +41,7 @@
             "side": "SELL",
             "qty": 65,
             "entry": 204.95,
-            "cur": 204.95,
+            "cur": 176.6,
             "high": 204.95,
             "sl": 245.94,
             "live": true
@@ -53,8 +53,8 @@
             "side": "SELL",
             "qty": 65,
             "entry": 160.85,
-            "cur": 160.85,
-            "high": 160.85,
+            "cur": 193.3,
+            "high": 193.3,
             "sl": 193.02,
             "live": true
           }
@@ -67,10 +67,12 @@
         "entry_time": "10:00",
         "spot": 25645.2
       },
-      "pnl": 0.0,
+      "pnl": -13.0,
       "events": [
-        "10:00 Entry @ NIFTY 25,645"
-      ]
+        "10:00 Entry @ NIFTY 25,645",
+        "10:08 Exit \u2212\u20b913"
+      ],
+      "reentry_at": "2026-12-03T10:23:26.784879"
     }
   }
 }
