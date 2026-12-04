@@ -289,5 +289,16 @@
    }
   },
   "total": -91.0
+ },
+ {
+  "date": "2026-12-04",
+  "strategies": {
+   "hedged_selling": {
+    "pnl": 565.5,
+    "status": "CLOSED",
+    "note": "Time exit"
+   }
+  },
+  "total": 565.5
  }
 ]
