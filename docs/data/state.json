@@ -5,8 +5,8 @@
   "stale_warned": false,
   "strategies": {
     "hedged_selling": {
-      "status": "REENTRY_WAIT",
-      "note": "Stop-loss hit on 25750 PE",
+      "status": "OPEN",
+      "note": "Re-entry 15 min after stop-loss",
       "trade": {
         "kind": "seller",
         "legs": [
@@ -16,9 +16,9 @@
             "opt": "CE",
             "side": "BUY",
             "qty": 65,
-            "entry": 20.75,
-            "cur": 15.7,
-            "high": 21.4,
+            "entry": 18.25,
+            "cur": 18.25,
+            "high": 18.25,
             "sl": null,
             "live": true
           },
@@ -28,9 +28,9 @@
             "opt": "PE",
             "side": "BUY",
             "qty": 65,
-            "entry": 21.45,
-            "cur": 26.6,
-            "high": 26.6,
+            "entry": 21.15,
+            "cur": 21.15,
+            "high": 21.15,
             "sl": null,
             "live": true
           },
@@ -40,10 +40,10 @@
             "opt": "CE",
             "side": "SELL",
             "qty": 65,
-            "entry": 117.3,
-            "cur": 93.4,
-            "high": 120.9,
-            "sl": 140.76,
+            "entry": 106.95,
+            "cur": 106.95,
+            "high": 106.95,
+            "sl": 149.73,
             "live": true
           },
           {
@@ -52,25 +52,26 @@
             "opt": "PE",
             "side": "SELL",
             "qty": 65,
-            "entry": 100.25,
-            "cur": 120.4,
-            "high": 120.4,
-            "sl": 120.3,
+            "entry": 102.95,
+            "cur": 102.95,
+            "high": 102.95,
+            "sl": 144.13,
             "live": true
           }
         ],
         "target": 4000,
         "stop": -4000,
         "exit": "15:25",
-        "reentry": false,
-        "why": "Daily 10 AM entry",
-        "entry_time": "10:00",
-        "spot": 25745.3
+        "reentry": true,
+        "why": "Re-entry 15 min after stop-loss",
+        "entry_time": "10:30",
+        "spot": 25746.15
       },
       "pnl": 250.25,
       "events": [
         "10:00 Entry @ NIFTY 25,745",
-        "10:15 Exit +\u20b9250"
+        "10:15 Exit +\u20b9250",
+        "10:30 Re-entry @ NIFTY 25,746"
       ],
       "reentry_at": "2026-12-07T10:30:33.625862"
     }
