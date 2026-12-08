@@ -5,72 +5,73 @@
   "stale_warned": false,
   "strategies": {
     "hedged_selling": {
-      "status": "REENTRY_WAIT",
-      "note": "Stop-loss hit on 26000 CE",
+      "status": "OPEN",
+      "note": "Re-entry 15 min after stop-loss",
       "trade": {
         "kind": "seller",
         "legs": [
           {
-            "symbol": "NIFTY 08 DEC 26300 CE",
-            "strike": 26300,
+            "symbol": "NIFTY 08 DEC 26400 CE",
+            "strike": 26400,
             "opt": "CE",
             "side": "BUY",
             "qty": 65,
-            "entry": 1.95,
-            "cur": 2.9,
-            "high": 2.9,
+            "entry": 3.75,
+            "cur": 3.75,
+            "high": 3.75,
             "sl": null,
             "live": true
           },
           {
-            "symbol": "NIFTY 08 DEC 25700 PE",
-            "strike": 25700,
+            "symbol": "NIFTY 08 DEC 25800 PE",
+            "strike": 25800,
             "opt": "PE",
             "side": "BUY",
             "qty": 65,
-            "entry": 3.8,
-            "cur": 3.35,
-            "high": 4.15,
+            "entry": 5.25,
+            "cur": 5.25,
+            "high": 5.25,
             "sl": null,
             "live": true
           },
           {
-            "symbol": "NIFTY 08 DEC 26000 CE",
-            "strike": 26000,
+            "symbol": "NIFTY 08 DEC 26100 CE",
+            "strike": 26100,
             "opt": "CE",
+            "side": "SELL",
+            "qty": 65,
+            "entry": 75.45,
+            "cur": 75.45,
+            "high": 75.45,
+            "sl": 105.63,
+            "live": true
+          },
+          {
+            "symbol": "NIFTY 08 DEC 26100 PE",
+            "strike": 26100,
+            "opt": "PE",
             "side": "SELL",
             "qty": 65,
             "entry": 51.2,
-            "cur": 75.2,
-            "high": 75.2,
-            "sl": 61.44,
-            "live": true
-          },
-          {
-            "symbol": "NIFTY 08 DEC 26000 PE",
-            "strike": 26000,
-            "opt": "PE",
-            "side": "SELL",
-            "qty": 65,
-            "entry": 55.25,
-            "cur": 38.85,
-            "high": 62.75,
-            "sl": 66.3,
+            "cur": 51.2,
+            "high": 51.2,
+            "sl": 71.68,
             "live": true
           }
         ],
         "target": 4000,
         "stop": -4000,
         "exit": "15:25",
-        "reentry": false,
-        "why": "Daily 10 AM entry",
-        "entry_time": "10:00",
-        "spot": 25985.35
+        "reentry": true,
+        "why": "Re-entry 15 min after stop-loss",
+        "entry_time": "10:30",
+        "spot": 26107.15
       },
       "pnl": -461.5,
       "events": [
         "10:00 Entry @ NIFTY 25,985",
-        "10:15 Exit \u2212\u20b9462"
+        "10:15 Exit \u2212\u20b9462",
+        "10:30 Re-entry @ NIFTY 26,107"
       ],
       "reentry_at": "2026-12-08T10:30:26.032988"
     }
