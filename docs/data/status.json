@@ -6,7 +6,7 @@
   ]
  },
  "date": "2026-12-08",
- "last_tick": "15:29:47",
+ "last_tick": "15:39:30",
  "price_source": "Dhan (not connected yet)",
  "quotes_error": "",
  "last_error": "",
@@ -70,12 +70,12 @@
   }
  ],
  "totals": {
-  "week": -58.5,
-  "month": 425.75,
-  "all": -1437.8,
-  "days": 23,
+  "week": -211.25,
+  "month": 273.0,
+  "all": -1590.55,
+  "days": 24,
   "per_strategy": {
-   "hedged_selling": 1643.2,
+   "hedged_selling": 1490.45,
    "nifty_10_12_put": 0.0,
    "nifty_gap_drive": -1800.5,
    "nifty_1pm_drop": 955.5,
@@ -84,5 +84,5 @@
    "trend_hedged_straddle": 0.0
   }
  },
- "updated_at": "2026-12-08 15:29:47 IST"
+ "updated_at": "2026-12-08 15:40:01 IST"
 }
