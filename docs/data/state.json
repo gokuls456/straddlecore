@@ -5,73 +5,15 @@
   "stale_warned": false,
   "strategies": {
     "hedged_selling": {
-      "status": "OPEN",
-      "note": "Re-entry 15 min after stop-loss",
-      "trade": {
-        "kind": "seller",
-        "legs": [
-          {
-            "symbol": "NIFTY 08 DEC 26400 CE",
-            "strike": 26400,
-            "opt": "CE",
-            "side": "BUY",
-            "qty": 65,
-            "entry": 3.75,
-            "cur": 1.9,
-            "high": 4.2,
-            "sl": null,
-            "live": true
-          },
-          {
-            "symbol": "NIFTY 08 DEC 25800 PE",
-            "strike": 25800,
-            "opt": "PE",
-            "side": "BUY",
-            "qty": 65,
-            "entry": 5.25,
-            "cur": 5.7,
-            "high": 5.7,
-            "sl": null,
-            "live": true
-          },
-          {
-            "symbol": "NIFTY 08 DEC 26100 CE",
-            "strike": 26100,
-            "opt": "CE",
-            "side": "SELL",
-            "qty": 65,
-            "entry": 75.45,
-            "cur": 46.8,
-            "high": 79.2,
-            "sl": 105.63,
-            "live": true
-          },
-          {
-            "symbol": "NIFTY 08 DEC 26100 PE",
-            "strike": 26100,
-            "opt": "PE",
-            "side": "SELL",
-            "qty": 65,
-            "entry": 51.2,
-            "cur": 71.65,
-            "high": 71.65,
-            "sl": 71.68,
-            "live": true
-          }
-        ],
-        "target": 4000,
-        "stop": -4000,
-        "exit": "15:25",
-        "reentry": true,
-        "why": "Re-entry 15 min after stop-loss",
-        "entry_time": "10:30",
-        "spot": 26107.15
-      },
-      "pnl": -461.5,
+      "status": "CLOSED",
+      "note": "Stop-loss hit on 26100 PE",
+      "trade": null,
+      "pnl": -152.75,
       "events": [
         "10:00 Entry @ NIFTY 25,985",
         "10:15 Exit \u2212\u20b9462",
-        "10:30 Re-entry @ NIFTY 26,107"
+        "10:30 Re-entry @ NIFTY 26,107",
+        "10:42 Exit +\u20b9309"
       ],
       "reentry_at": "2026-12-08T10:30:26.032988"
     }
