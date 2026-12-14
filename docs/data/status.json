@@ -70,7 +70,7 @@
   }
  ],
  "totals": {
-  "week": -211.25,
+  "week": 0,
   "month": 273.0,
   "all": -1590.55,
   "days": 24,
@@ -84,5 +84,5 @@
    "trend_hedged_straddle": 0.0
   }
  },
- "updated_at": "2026-12-11 15:40:02 IST"
+ "updated_at": "2026-12-14 09:00:21 IST"
 }
