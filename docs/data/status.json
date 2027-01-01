@@ -71,7 +71,7 @@
  ],
  "totals": {
   "week": 0,
-  "month": 273.0,
+  "month": 0,
   "all": -1590.55,
   "days": 24,
   "per_strategy": {
@@ -84,5 +84,5 @@
    "trend_hedged_straddle": 0.0
   }
  },
- "updated_at": "2026-12-31 15:40:24 IST"
+ "updated_at": "2027-01-01 09:00:23 IST"
 }
